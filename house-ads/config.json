@@ -437,7 +437,7 @@
     {
       "id": "com.x91932.moupai",
       "enabled": true,
-      "weight": 1,
+      "weight": 2,
       "ios": { "appStoreId": "6822964506" },
       "android": { "packageId": "com.x91932.moupai" },
       "icon": "https://qkserve.github.io/house-ads/icons/com.x91932.moupai.png",
@@ -523,7 +523,7 @@
     {
       "id": "jp.co.quickserve.mokunoku",
       "enabled": true,
-      "weight": 1,
+      "weight": 2,
       "ios": { "appStoreId": "6825223329" },
       "android": { "packageId": "jp.co.quickserve.mokunoku" },
       "icon": "https://qkserve.github.io/house-ads/icons/jp.co.quickserve.mokunoku.png",
@@ -609,7 +609,7 @@
     {
       "id": "com.x91932.rakugakiroad",
       "enabled": true,
-      "weight": 1,
+      "weight": 2,
       "ios": { "appStoreId": "6833730878" },
       "android": { "packageId": "com.x91932.rakugakiroad" },
       "icon": "https://qkserve.github.io/house-ads/icons/com.x91932.rakugakiroad.png",
@@ -695,7 +695,7 @@
     {
       "id": "jp.co.quickserve.todaysdinner",
       "enabled": true,
-      "weight": 1,
+      "weight": 2,
       "ios": { "appStoreId": "6831109267" },
       "android": { "packageId": "jp.co.quickserve.todaysdinner" },
       "icon": "https://qkserve.github.io/house-ads/icons/jp.co.quickserve.todaysdinner.png",
