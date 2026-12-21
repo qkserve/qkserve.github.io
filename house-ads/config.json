@@ -522,7 +522,7 @@
     },
     {
       "id": "jp.co.quickserve.mokunoku",
-      "enabled": true,
+      "enabled": false,
       "weight": 2,
       "ios": { "appStoreId": "6825223329" },
       "android": { "packageId": "jp.co.quickserve.mokunoku" },
@@ -694,7 +694,7 @@
     },
     {
       "id": "jp.co.quickserve.todaysdinner",
-      "enabled": true,
+      "enabled": false,
       "weight": 2,
       "ios": { "appStoreId": "6831109267" },
       "android": { "packageId": "jp.co.quickserve.todaysdinner" },
