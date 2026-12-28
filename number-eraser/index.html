@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>車のナンバー隠し | AIが見つけて、好きなプレートに置き換え</title>
-  <meta name="description" content="車の写真のナンバープレートをAIで自動検出。ぼかしやモザイクではなく、好きなプレートに置き換えて隠せるiPhone・iPad・Android アプリです。">
+  <meta name="description" content="車の写真や動画のナンバープレートをAIで自動検出。ぼかしやモザイクではなく、好きなプレートに置き換えて隠せるiPhone・iPad・Android アプリです。">
   <meta name="theme-color" content="#111a2d">
   <link rel="icon" href="img/icon.png">
   <link rel="canonical" href="https://qkserve.github.io/number-eraser/">
@@ -12,7 +12,7 @@
   <link rel="alternate" hreflang="en" href="https://qkserve.github.io/number-eraser/en/">
   <link rel="alternate" hreflang="x-default" href="https://qkserve.github.io/number-eraser/">
   <meta property="og:title" content="車のナンバー隠し | AIが見つけて、好きなプレートに置き換え">
-  <meta property="og:description" content="AIがナンバープレートを見つけ、好きな色・文字・画像のプレートに置き換えて隠します。ぼかしやモザイクではなく、車の写真の見た目を保ったまま。">
+  <meta property="og:description" content="AIがナンバープレートを見つけ、好きな色・文字・画像のプレートに置き換えて隠します。ぼかしやモザイクではなく、車の写真や動画の見た目を保ったまま。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:locale:alternate" content="en_US">
@@ -103,6 +103,7 @@
     .use-layout{display:grid;grid-template-columns:.78fr 1.22fr;gap:110px;align-items:start}
     .use-list{margin:6px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
     .use-list li{display:grid;grid-template-columns:48px 1fr;gap:18px;align-items:center;padding:25px 4px;border-bottom:1px solid var(--line);font-weight:800;letter-spacing:-.02em}
+    .use-list.plan-list li{grid-template-columns:76px 1fr}
     .use-list span{color:var(--gold-ink);font-size:.72rem;letter-spacing:.12em}
     .cta{position:relative;padding:128px 0;background:var(--navy);color:#fff;text-align:center;overflow:hidden}
     .cta::before{content:"";position:absolute;left:50%;top:50%;width:700px;height:240px;border:1px solid rgba(200,162,74,.23);border-radius:50%;transform:translate(-50%,-50%) rotate(-6deg)}
@@ -188,6 +189,20 @@
       </div>
     </section>
 
+    <section class="uses" aria-labelledby="video-title">
+      <div class="wrap use-layout">
+        <div><p class="eyebrow">Video</p><h2 class="section-title" id="video-title">動画でも、<br>追って隠す。</h2><p class="section-lead">動画も端末内で処理し、プレートを合成した動画を新しく保存します。元の動画は変更せず、サーバーへも送信しません。動画機能は、iOS 版・Android 版ともバージョン 1.2.1 以降で利用できます。</p></div>
+        <ul class="use-list"><li><span>01</span>ナンバーを自動検出し、動きを追跡</li><li><span>02</span>どの時点でも枠を修正、見つからないナンバーは手動で追加</li><li><span>03</span>音声を残すか消すかを選んで書き出し</li></ul>
+      </div>
+    </section>
+
+    <section class="uses" aria-labelledby="premium-title">
+      <div class="wrap use-layout">
+        <div><p class="eyebrow">Plans</p><h2 class="section-title" id="premium-title">無料と、<br>プレミアム。</h2><p class="section-lead">プレミアムは月額の自動更新サブスクリプションです。初めての方には無料体験があります。価格と無料体験の期間は、アプリの購入画面でご確認ください。プレミアムは、iOS 版・Android 版ともバージョン 1.2.1 以降で利用できます。</p></div>
+        <ul class="use-list plan-list"><li><span>無料</span>写真の全機能を広告付きで利用。動画は1日1本、30秒まで書き出し</li><li><span>プレミアム</span>動画の書き出し回数は無制限、3分まで。写真の画面を含め広告なし</li></ul>
+      </div>
+    </section>
+
     <section class="uses" aria-labelledby="uses-title">
       <div class="wrap use-layout">
         <div><p class="eyebrow">Made for sharing</p><h2 class="section-title" id="uses-title">車の写真を<br>公開する<wbr>前に。</h2><p class="section-lead">自分の車も、偶然写り込んだ車も。共有する前に、ナンバーをプレートで隠せます。</p></div>
@@ -196,10 +211,10 @@
     </section>
 
     <section class="cta" aria-labelledby="cta-title">
-      <div class="wrap cta-inner"><img class="cta-icon" src="img/icon.png" width="256" height="256" loading="lazy" alt="車のナンバー隠し アプリアイコン"><p class="eyebrow">NumberEraser</p><h2 id="cta-title">写真を選んで、<br>ナンバーを隠す。</h2><p>アプリは無料で、広告が表示されます。iPhone・iPad と Android に対応。</p><div class="store-row" role="group" aria-label="アプリを入手"><a class="store-badge" href="https://apps.apple.com/app/id6808107027" target="_blank" rel="noopener"><img src="img/badges/app-store-ja.svg" width="141" height="52" alt="App Store からダウンロード"></a><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.x91932.numbereraser" target="_blank" rel="noopener"><img src="img/badges/google-play-ja.png" class="gp-ja" width="176" height="68" alt="Google Play で手に入れよう"></a></div></div>
+      <div class="wrap cta-inner"><img class="cta-icon" src="img/icon.png" width="256" height="256" loading="lazy" alt="車のナンバー隠し アプリアイコン"><p class="eyebrow">NumberEraser</p><h2 id="cta-title">写真を選んで、<br>ナンバーを隠す。</h2><p>写真の全機能は無料 (広告あり)。動画とプレミアムは、バージョン 1.2.1 以降で利用できます。</p><div class="store-row" role="group" aria-label="アプリを入手"><a class="store-badge" href="https://apps.apple.com/app/id6808107027" target="_blank" rel="noopener"><img src="img/badges/app-store-ja.svg" width="141" height="52" alt="App Store からダウンロード"></a><a class="store-badge" href="https://play.google.com/store/apps/details?id=com.x91932.numbereraser" target="_blank" rel="noopener"><img src="img/badges/google-play-ja.png" class="gp-ja" width="176" height="68" alt="Google Play で手に入れよう"></a></div></div>
     </section>
   </main>
 
-  <footer><div class="wrap footer-inner"><nav class="footer-links" aria-label="フッターナビゲーション"><a href="./support/">サポート</a><a href="./terms/">利用規約</a><a href="/privacy/">プライバシーポリシー</a></nav><span>© 株式会社クイックサーブ</span></div><p class="wrap tm">Apple、Apple のロゴ、iPhone、iPad は、米国その他の国や地域で登録された Apple Inc. の商標です。App Store は Apple Inc. のサービスマークです。Google Play および Google Play ロゴは Google LLC の商標です。</p></footer>
+  <footer><div class="wrap footer-inner"><nav class="footer-links" aria-label="フッターナビゲーション"><a href="./support/">サポート</a><a href="./terms/">利用規約</a><a href="./tokushoho/">特定商取引法に基づく表記</a><a href="/privacy/">プライバシーポリシー</a></nav><span>© 株式会社クイックサーブ</span></div><p class="wrap tm">Apple、Apple のロゴ、iPhone、iPad は、米国その他の国や地域で登録された Apple Inc. の商標です。App Store は Apple Inc. のサービスマークです。Google Play および Google Play ロゴは Google LLC の商標です。</p></footer>
 </body>
 </html>
